@@ -1,0 +1,7 @@
+{
+  "id": "minecraft",
+  "assets": {
+    "background": "assets/themes/minecraft.png",
+    "logo": "assets/themes/minecraft_logo.png"
+  }
+}

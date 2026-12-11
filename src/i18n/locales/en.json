@@ -1,0 +1,112 @@
+{
+  "languageName": "English",
+  "language": { "button": "Language" },
+  "common": { "cancel": "Cancel", "close": "Close", "submit": "Submit" },
+  "fullscreen": { "enter": "Enter fullscreen", "exit": "Exit fullscreen" },
+  "settings": {
+    "title": "Settings",
+    "selectFile": "Select File",
+    "audio": "Audio Configuration",
+    "musicVolume": "Music Volume",
+    "sfxVolume": "SFX Volume",
+    "dangerZone": "Danger Zone",
+    "deleteProgress": "DELETE PROFILE PROGRESS"
+  },
+  "reset": {
+    "title": "Delete Progress?",
+    "question": "Are you sure you want to delete all progress for this profile?",
+    "irreversible": "This action is irreversible!",
+    "typeBefore": "Type",
+    "typeAfter": "to confirm:",
+    "confirmWord": "DELETE",
+    "error": "Please type {word} to confirm.",
+    "delete": "Delete"
+  },
+  "profile": {
+    "parent": "Parent",
+    "parentQuestion": "Parent?",
+    "levelShort": "LV.",
+    "skillProficiency": "Skill Proficiency"
+  },
+  "parental": {
+    "question": "What is this?",
+    "answer": "FLOPPY DISK",
+    "error": "Incorrect answer. Try again!"
+  },
+  "cosmetics": {
+    "title": "Themes & Cosmetics",
+    "themeSelect": "Theme Select",
+    "borderEffects": "Border Effects",
+    "color": "Color",
+    "active": "ACTIVE",
+    "badgeRequired": "{badge} Badge Required",
+    "earnBadge": "Earn the {badge} badge to unlock this effect",
+    "unlocked": "Unlocked",
+    "locked": "Locked"
+  },
+  "menu": {
+    "achievements": "Achievements",
+    "totalLevel": "Total Level:",
+    "badges": "Badges:",
+    "achievementsCount": "Achievements:",
+    "level": "Lvl {level}",
+    "specialAchievements": "Special Achievements",
+    "progress": "Progress: {progress}",
+    "next": "Next: {next}",
+    "maxTier": "MAX TIER REACHED!"
+  },
+  "toast": {
+    "achievementUnlocked": "ACHIEVEMENT UNLOCKED!",
+    "tier": "{tier} Tier"
+  },
+  "game": {
+    "round": "Round: {round}",
+    "watch": "Watch!",
+    "yourTurn": "Your turn!",
+    "complete": "Complete!",
+    "skip": "Skip / Manual Success",
+    "difficulty": "Difficulty {difficulty}",
+    "gameOver": "Game Over! Rounds: {rounds}",
+    "retry": "Retry",
+    "battle": "⚔ BATTLE ⚔"
+  },
+  "loading": {
+    "title": "Loading..."
+  },
+  "mic": {
+    "listening": "Listening...",
+    "off": "Mic Off",
+    "denied": "Mic permission denied",
+    "unavailable": "Mic not available",
+    "tapToSpeak": "Tap to Speak"
+  },
+  "quest": {
+    "target": "Target",
+    "skill": "Skill",
+    "level": "Level",
+    "quest": "Quest"
+  },
+  "loot": {
+    "levelReached": "LEVEL {level} REACHED!",
+    "unlocked": "Unlocked",
+    "newRank": "New Rank!",
+    "phantomBonus": "Phantom Bonus!"
+  },
+  "death": {
+    "title": "YOU DIED",
+    "levelLost": "Level -1",
+    "rest": "Take a moment to rest..."
+  },
+  "restored": { "title": "LEVEL RESTORED!", "welcome": "Welcome back, hero!" },
+  "bugReport": {
+    "title": "Discovered a bug?",
+    "description": "What happened?",
+    "screenshots": "Screenshots (up to {max})",
+    "attachSave": "Attach my game save",
+    "alwaysAttached": "The error log and your device info are always attached.",
+    "notConfigured": "Bug reporting is not configured on this copy of the game.",
+    "send": "Send report",
+    "sending": "Sending...",
+    "sent": "Thanks! Your report was received."
+  }
+}

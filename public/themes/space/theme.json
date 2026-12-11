@@ -1,0 +1,14 @@
+{
+  "id": "space",
+  "assets": {
+    "background": "assets/themes/Scifi.png",
+    "logo": "assets/themes/space_logo.webp"
+  },
+  "sounds": {
+    "bgm": [
+      "assets/sounds/bgm/piano1.mp3",
+      "assets/sounds/bgm/piano2.mp3",
+      "assets/sounds/bgm/piano3.mp3"
+    ]
+  }
+}

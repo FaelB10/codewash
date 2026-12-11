@@ -1,0 +1,14 @@
+{
+  "id": "fantasy",
+  "assets": {
+    "background": "assets/themes/fantasy.png",
+    "logo": "assets/themes/fantasy_logo.webp"
+  },
+  "sounds": {
+    "bgm": [
+      "assets/sounds/bgm/calm1.mp3",
+      "assets/sounds/bgm/calm2.mp3",
+      "assets/sounds/bgm/calm3.mp3"
+    ]
+  }
+}
